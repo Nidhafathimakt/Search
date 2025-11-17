@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ font-family: "Nunito", sans-serif;
+}
+.main-container {
+  background-color: blueviolet;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+}
+.phone{
+  background-color: white;
+  width: 26%;
+  height: 500px;
+  margin-top: 5%;
+  margin-left: 8%;
+  position: relative;
+  border-radius: 60px;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.screen{
+  background-color: black;
+  width: 94%;
+  position: absolute;
+  height: 480px;
+border-radius: 50px;
+}
+.speeker{
+  background-color: white;
+  width: 40%;
+  height: 25px;
+  border-radius: 20px;
+  margin-left: 29%;
+  margin-top: -3%;
+}
+input{
+  margin-left: 22%;
+  border-radius: 20px;
+  height: 25px;
+  border: 0;
+}
+
+.title-text {
+  font-size: 65px;
+  font-weight: 800;
+  color: rgb(197, 195, 195);
+  line-height: 75px;
+}
+.scroll{
+  background-color: white;
+  height: 370px;
+  width:  8%;
+}
+.scrollBar{
+  background-color: grey;
+  height: 100px;
+  width: 3%;
+  border-radius: 30px;
+  position: absolute;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.productList {
+  overflow-y: auto;
+  height: 350px;
+}
